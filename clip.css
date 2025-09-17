@@ -1,0 +1,79 @@
+#{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.we{
+    margin-top: 0px;
+}
+.one{
+        background-color: hsl(171, 66%, 44%) ;
+        border-radius: 5px;
+        color: white;
+}
+.two{
+   background-color:hsl(233, 100%, 69%);
+   border-radius: 5px;
+   color: white;
+}
+.about{
+        display: flex;
+}
+.just{
+    color:  hsl(201, 11%, 66%);
+}
+.red{
+    margin-top: 50px;
+}
+.for{
+    margin-right: 200px;
+}
+.instant{
+    margin-right: 
+}
+.sow{
+    display:
+}
+p{
+    font-weight: lighter;
+    color:  hsl(201, 11%, 66%)
+}
+.got{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+.sow{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.sad{
+    justify-content: space-between;
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+.one{
+    margin-top: 10px;
+    width: 150px;
+    border-radius: 20px;
+}
+.two{
+    width: 150px;
+    border-radius: 20px;
+}
+.fag{
+    background-color:hsla(202, 11%, 66%, 0.084) ;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+.press{
+    height: 40px;
+}
